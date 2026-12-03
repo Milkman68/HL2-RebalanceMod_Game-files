@@ -1,8 +1,82 @@
 WeaponData
 {
+	"tracer_type"					"Tracer"
+	"impact_effect"					""
+	
+	// Firing Parameters
+	Primary
+	{
+		"firecount"						"1"
+		"fireinterval"					"0.75"
+		"fireinterval_semiauto"			"0.0"
+		"fireinterval_add_animtime"		"false"
+		"firerate"						"0.75"
+		"bullets"						"1"
+		"spreadcone"					"0.0 0.0 1.0"
+		"ammo_drain"					"1"
+		"ammo_drain_per_attack"			"false"
+		"sound_per_attack"				"false"
+	}
+	Npc
+	{
+		"spreadcone"				"1.0 1.0 1.0" 
+	}
+	
 	AnimSpeed
 	{
 		"ACT_VM_DRAW"		"1.4"
+	}
+	ShotRegulator
+	{	
+		// ==============================================================
+		// DIFFICULTY:			[EASY]			[NORMAL]		[HARD]
+		// ==============================================================
+
+		"firerate_scale"		"1.0			1.0				1.0"		// How much to scale the weapon's firerate
+		"shot_count"			"1	 1			1	1			1	1"		// Min-max amount of shots in a burst
+		"burst_time"			"1.5 1.75		1.0 1.5			0.75 1.25"	// Min-max time between bursts
+		"spread_scale"			"1.5 0.8		1.5 0.8			1.5 0.8"	// How much to scale the weapon's spread.
+
+		"enemies"
+		{	
+		// ==============================================================
+		// Metrocops
+		// ==============================================================
+			"tier_1" 
+			{
+				"spread_scale"	"1.75 0.8		1.75 0.8		1.75 0.8"
+			}
+		// ==============================================================
+		// Combine Soldiers / Metrocop Elites
+		// ==============================================================
+			"tier_2" 
+			{
+			}
+		// ==============================================================
+		// Combine Elites
+		// ==============================================================
+			"tier_3" 
+			{
+				"spread_scale"	"1.25 0.8		1.25 0.8		1.25 0.8"
+			}
+		}
+		"companions"
+		{	
+		// ==============================================================
+		// Citizens
+		// ==============================================================
+			"tier_1" 
+			{
+				"spread_scale"	"1.75 0.8		1.75 0.8		1.75 0.8"
+			}
+		// ==============================================================
+		// Essential Allies
+		// ==============================================================
+			"tier_2"
+			{
+				"spread_scale"	"1.25 0.8		1.25 0.8		1.25 0.8"
+			}
+		}
 	}
 	TextureData
 	{
@@ -23,58 +97,6 @@ WeaponData
 				"width"		"96"
 				"height"	"96"
 				"scale"		"0.7"
-		}
-	}
-	ShotRegulator
-	{	
-		// ==============================================================
-		// DIFFICULTY:			[EASY]			[NORMAL]		[HARD]
-		// ==============================================================
-
-		"firerate_scale"		"1.0			1.0				1.0"		// How much to scale the weapon's firerate
-		"shot_count"			"1	 1			1	1			1	1"		// Min-max amount of shots in a burst
-		"burst_time"			"1.5 1.75		1.0 1.5			0.75 1.25"	// Min-max time between bursts
-		"spread_scale"			"good			good			good"	// How much to scale the weapon's spread.
-
-		"enemies"
-		{	
-		// ==============================================================
-		// Metrocops
-		// ==============================================================
-			"tier_1" 
-			{
-				"spread_scale"	"average		average		average"
-			}
-		// ==============================================================
-		// Combine Soldiers / Metrocop Elites
-		// ==============================================================
-			"tier_2" 
-			{
-			}
-		// ==============================================================
-		// Combine Elites
-		// ==============================================================
-			"tier_3" 
-			{
-				"spread_scale"	"very_good		very_good			very_good"
-			}
-		}
-		"companions"
-		{	
-		// ==============================================================
-		// Citizens
-		// ==============================================================
-			"tier_1" 
-			{
-				"spread_scale"	"average		average				average"
-			}
-		// ==============================================================
-		// Essential Allies
-		// ==============================================================
-			"tier_2"
-			{
-				"spread_scale"	"very_good		very_good			very_good"
-			}
 		}
 	}
 }

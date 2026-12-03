@@ -1,8 +1,89 @@
 WeaponData
 {
+	"tracer_type"					"Tracer"
+	"impact_effect"					""
+	
+	// Firing Parameters
+	Primary
+	{
+		"firecount"						"1"
+		"fireinterval"					"0.055"
+		"fireinterval_semiauto"			"0.0"
+		"fireinterval_add_animtime"		"false"
+		"firerate"						"0.055"
+		"bullets"						"1"
+		"spreadcone"					"4.5 4.5 1.0"
+		"ammo_drain"					"1"
+		"ammo_drain_per_attack"			"false"
+		"sound_per_attack"				"false"
+	}
+	Secondary
+	{
+		"firecount"						"1"
+		"fireinterval"					"1.0"
+		"fireinterval_semiauto"			"0.0"
+		"fireinterval_add_animtime"		"false"
+		"firerate"						"0.5"
+		"ammo_drain"					"1"
+		"ammo_drain_per_attack"			"false"
+		"sound_per_attack"				"false"
+	}
+	
 	AnimSpeed
 	{
 		"ACT_VM_DRAW"		"1.4"
+	}
+	ShotRegulator
+	{	
+		// ==============================================================
+		// DIFFICULTY:			[EASY]			[NORMAL]		[HARD]
+		// ==============================================================
+
+		"firerate_scale"		"1.0			1.0				1.0"		// How much to scale the weapon's firerate
+		"shot_count"			"3	 4			4	5			5	6"		// Min-max amount of shots in a burst
+		"burst_time"			"0.6 0.9		0.4	0.7			0.2	0.5"	// Min-max time between bursts
+		"spread_scale"			"1.5 0.8		1.5 0.8			1.5 0.8"	// How much to scale the weapon's spread.
+
+		"enemies"
+		{	
+		// ==============================================================
+		// Metrocops
+		// ==============================================================
+			"tier_1" 
+			{
+				"spread_scale"	"1.75 0.8		1.75 0.8		1.75 0.8"
+			}
+		// ==============================================================
+		// Combine Soldiers
+		// ==============================================================
+			"tier_2" 
+			{
+			}
+		// ==============================================================
+		// Combine Elites
+		// ==============================================================
+			"tier_3" 
+			{
+				"spread_scale"	"1.0 1.0		1.0 1.0			1.0 1.0"
+			}
+		}
+		"companions"
+		{	
+		// ==============================================================
+		// Citizens
+		// ==============================================================
+			"tier_1" 
+			{
+				"spread_scale"	"1.75 0.8		1.75 0.8		1.75 0.8"
+			}
+		// ==============================================================
+		// Essential Allies
+		// ==============================================================
+			"tier_2"
+			{
+				"spread_scale"	"1.0 1.0		1.0 1.0			1.0 1.0"
+			}
+		}
 	}
 	TextureData
 	{
@@ -23,58 +104,6 @@ WeaponData
 				"width"		"96"
 				"height"	"96"
 				"scale"		"0.8"
-		}
-	}
-	ShotRegulator
-	{	
-		// ==============================================================
-		// DIFFICULTY:			[EASY]			[NORMAL]		[HARD]
-		// ==============================================================
-
-		"firerate_scale"		"1.0			1.0				1.0"		// How much to scale the weapon's firerate
-		"shot_count"			"3	 4			4	5			5	6"		// Min-max amount of shots in a burst
-		"burst_time"			"0.6 0.9		0.4	0.7			0.2	0.5"	// Min-max time between bursts
-		"spread_scale"			"good			good			good"	// How much to scale the weapon's spread.
-
-		"enemies"
-		{	
-		// ==============================================================
-		// Metrocops
-		// ==============================================================
-			"tier_1" 
-			{
-				"spread_scale"	"average		average			average"
-			}
-		// ==============================================================
-		// Combine Soldiers
-		// ==============================================================
-			"tier_2" 
-			{
-			}
-		// ==============================================================
-		// Combine Elites
-		// ==============================================================
-			"tier_3" 
-			{
-				"spread_scale"	"perfect		perfect			perfect"
-			}
-		}
-		"companions"
-		{	
-		// ==============================================================
-		// Citizens
-		// ==============================================================
-			"tier_1" 
-			{
-				"spread_scale"	"average		average		average"
-			}
-		// ==============================================================
-		// Essential Allies
-		// ==============================================================
-			"tier_2"
-			{
-				"spread_scale"	"perfect		perfect			perfect"
-			}
 		}
 	}
 }

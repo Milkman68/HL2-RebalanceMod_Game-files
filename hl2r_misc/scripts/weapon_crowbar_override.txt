@@ -1,5 +1,16 @@
 WeaponData
 {
+	// Firing Parameters
+	Primary
+	{
+		"firecount"						"1"
+		"fireinterval"					"0.4"
+		"fireinterval_semiauto"			"0.0"
+		"fireinterval_add_animtime"		"false"
+		"firerate"						"0.4"
+		"sound_per_attack"				"false"
+	}
+	
 	AnimSpeed
 	{
 		"ACT_VM_DRAW"		"1.4"

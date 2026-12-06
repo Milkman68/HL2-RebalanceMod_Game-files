@@ -2,6 +2,19 @@
 
 WeaponData
 {
+	Primary
+	{
+		"firecount"						"1"
+		"fireinterval"					"1.0"
+		"fireinterval_semiauto"			"0.0"
+		"fireinterval_add_animtime"		"false"
+		"firerate"						"1.0"
+		"bullets"						"1"
+		"spreadcone"					"1.0 1.0 1.0"
+		"ammo_drain"					"1"
+		"ammo_drain_per_attack"			"false"
+		"sound_per_attack"				"false"
+	}
 	ShotRegulator
 	{	
 		// ==============================================================

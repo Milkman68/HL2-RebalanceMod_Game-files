@@ -28,7 +28,7 @@ WeaponData
 		"spreadcone"					"3.0 3.0 1.0"
 		"ammo_drain"					"1"
 		"ammo_drain_per_attack"			"false"
-		sound_per_attack"				"false"
+		"sound_per_attack"				"false"
 	}
 	Npc
 	{

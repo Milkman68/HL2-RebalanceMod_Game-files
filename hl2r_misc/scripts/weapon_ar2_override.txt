@@ -7,7 +7,7 @@ WeaponData
 	Primary
 	{
 		"firecount"						"3"
-		"fireinterval"					"0.1"
+		"fireinterval"					"0.05"
 		"fireinterval_semiauto"			"0.0"
 		"fireinterval_add_animtime"		"false"
 		"firerate"						"0.09"
@@ -27,11 +27,11 @@ WeaponData
 		"ammo_drain"					"1"
 		"ammo_drain_per_attack"			"false"
 		"sound_per_attack"				"false"
-		"charge_time"					"0.25"
+		"charge_time"					"0.5"
 		"projectile_speed"				"1300"
 		"timer"							"2.0"
 	}
-	Npc
+	NpcSecondary
 	{
 		"projectile_speed"				"1000"
 		"timer"							"2.0"

@@ -9,6 +9,11 @@ WeaponData
 		"fireinterval_add_animtime"		"false"
 		"firerate"						"0.4"
 		"sound_per_attack"				"false"
+		"range"							"75"
+		
+		// Viewpunch
+		"viewpunch"						"1.0 2.0 	-2.0 -1.0 	0.0 0.0 	1.0"
+		"viewshake_scale"				"3"
 	}
 	
 	AnimSpeed

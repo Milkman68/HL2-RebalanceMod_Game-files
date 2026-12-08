@@ -2,7 +2,9 @@ WeaponData
 {
 	AnimSpeed
 	{
-		"ACT_VM_DRAW"		"1.4"
+		"ACT_VM_DRAW"			"1.4"
+		"ACT_VM_RELOAD"			"1.15"
+		"ACT_VM_PRIMARYATTACK 	"2.0"
 	}
 	TextureData
 	{

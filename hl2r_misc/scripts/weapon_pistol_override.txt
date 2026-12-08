@@ -4,6 +4,11 @@ WeaponData
 	"impact_effect"					""
 
 	// Firing Parameters
+	Shared
+	{
+		"viewpunch_curve"						"accel"
+		"viewpunch_curve_penalty_decay_time"	"0.5"
+	}
 	Primary
 	{
 		"firecount"						"1"
@@ -16,6 +21,15 @@ WeaponData
 		"ammo_drain"					"1"
 		"ammo_drain_per_attack"			"false"
 		"sound_per_attack"				"false"
+		
+		// Viewpunch
+		"viewpunch"						"-0.6 -0.8  		-0.2 0.2 	0.0 0.0 	0.75"
+		"viewpunch_max"					"-5.0 -5.0 			-0.6 0.6 	0.0 0.0 	0.75"
+		
+		"viewpunch_penalty_percent"		"3"
+		"viewpunch_penalty_length"		"0.15"
+		
+		"viewshake_scale"				"1.0"
 	}
 	Secondary
 	{
@@ -29,6 +43,15 @@ WeaponData
 		"ammo_drain"					"1"
 		"ammo_drain_per_attack"			"false"
 		"sound_per_attack"				"false"
+		
+		// Viewpunch
+		"viewpunch"						"-0.6 -0.8 		-0.2 0.2 	0.0 0.0 	0.75"
+		"viewpunch_max"					"-5.0 -5.0 		-0.6 0.6 	0.0 0.0 	0.75"
+		
+		"viewpunch_penalty_percent"		"5"
+		"viewpunch_penalty_length"		"0.1"
+		
+		"viewshake_scale"				"1.0"
 	}
 	Npc
 	{

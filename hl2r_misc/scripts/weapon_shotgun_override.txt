@@ -3,7 +3,6 @@ WeaponData
 	"tracer_type"					"Tracer"
 	"impact_effect"					""
 	
-	
 	Primary
 	{
 		"firecount"						"1"
@@ -18,6 +17,10 @@ WeaponData
 		"sound_per_attack"				"false"
 		"pump_delay"					"0.25"
 		"needspump"						"true"
+		
+		// Viewpunch
+		"viewpunch"						"-5 -5 		-0.6 0.6		-0.4 0.4 	1.0"
+		"viewshake_scale"				"3.0"
 	}
 	Secondary
 	{
@@ -33,6 +36,10 @@ WeaponData
 		"sound_per_attack"				"false"
 		"pump_delay"					"0.5"
 		"needspump"						"true"
+		
+		// Viewpunch
+		"viewpunch"						"-4 -4 		-2.0 2.0		-0.4 0.4 	1.0"
+		"viewshake_scale"				"3.0"
 	}
 	Npc
 	{

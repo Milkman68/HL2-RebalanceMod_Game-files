@@ -2,8 +2,6 @@
 *.lst
 *.ain
 *.sav
-*.vmt
-*.vtf
 *.tga
 *.vpk
 *.hl1
@@ -19,3 +17,5 @@ hl2_rebalance/stats.txt
 hl2_rebalance/gamestate.txt
 hl2_rebalance/cfg/server_blacklist.txt
 hl2_rebalance/cfg/config.cfg
+hl2_rebalance/materials/vgui/logos/spray.vtf
+hl2_rebalance/materials/vgui/logos/spray.vmt

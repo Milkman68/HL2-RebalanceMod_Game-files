@@ -4,6 +4,11 @@ WeaponData
 	"impact_effect"					"AR2Impact"
 	
 	// Firing Parameters
+	Shared
+	{
+		"viewpunch_curve"						"accel"
+		"viewpunch_curve_penalty_decay_time"	"0.5"
+	}
 	Primary
 	{
 		"firecount"						"3"
@@ -16,6 +21,15 @@ WeaponData
 		"ammo_drain"					"1"
 		"ammo_drain_per_attack"			"false"	
 		"sound_per_attack"				"false"
+		
+		// Viewpunch
+		"viewpunch"						"-0.2 -0.6 		-0.4 0.4 	-0.1 0.1 	0.75"
+		"viewpunch_max"					"-4.0 -4.5 		-0.8 0.8 	-0.2 0.2 	0.35"
+		
+		"viewpunch_penalty_percent"		"3"
+		"viewpunch_penalty_length"		"0.1"
+		
+		"viewshake_scale"				"0.5"
 	}
 	Secondary
 	{
@@ -30,6 +44,10 @@ WeaponData
 		"charge_time"					"0.5"
 		"projectile_speed"				"1300"
 		"timer"							"2.0"
+		
+		// Viewpunch
+		"viewpunch"						"-8 -12 		-2 2 	0.0 0.0 	0.75"
+		"viewsnap"						"-4 4			-4 4"
 	}
 	NpcSecondary
 	{

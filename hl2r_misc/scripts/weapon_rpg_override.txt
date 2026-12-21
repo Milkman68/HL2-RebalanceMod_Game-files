@@ -4,6 +4,17 @@ WeaponData
 	{
 		"ACT_VM_DRAW"		"1.4"
 	}
+	ShotRegulator
+	{	
+		// ==============================================================
+		// DIFFICULTY:			[EASY]			[NORMAL]		[HARD]
+		// ==============================================================
+
+		"firerate_scale"		"1.0			1.0				1.0"		// How much to scale the weapon's firerate
+		"shot_count"			"1	 1			1	1			1	1"		// Min-max amount of shots in a burst
+		"burst_time"			"0.3 0.6		0.3 0.6			0.3 0.6"	// Min-max time between bursts
+		"spread_scale"			"1.0 1.0		1.0 1.0			1.0 1.0"	// How much to scale the weapon's spread.
+	}
 	TextureData
 	{
 		"crosshair"
@@ -25,4 +36,5 @@ WeaponData
 				"scale"		"0.75"
 		}
 	}
+
 }

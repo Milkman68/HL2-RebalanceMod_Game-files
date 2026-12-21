@@ -1,0 +1,66 @@
+entedit
+{
+	// Metrocops
+	"key_get classname == npc_metropolice"
+	{
+		// Elites
+		"( mapname = trainstation && mapname <= 3 ) || mapname = background"
+		{
+			"rnd_chance 10"
+			{
+				"key_set manhacks"	"1"
+			}
+		}
+		"mapname = canals && mapname >= 3 || mapname = c17"
+		{
+			"rnd_chance 30"
+			{
+				"key_set manhacks"	"1"
+			}
+		}
+		
+		// Elite Weapons
+		"key_get manhacks == 1"
+		{
+			"mapname = canals && mapname >= 8"
+			{
+				"rnd_chance 30"
+				{
+					"key_convert additionalequipment" "weapon_pistol weapon_357"
+				}
+			}
+			"mapname = c17"
+			{
+				"key_convert additionalequipment" "weapon_smg1 weapon_357"
+				"key_convert additionalequipment" "weapon_pistol weapon_smg1"
+			}
+		}
+	}
+	// Soldiers
+	"key_get classname == npc_combine_s"
+	{
+		// Prisonguard weapons
+		"key_get model = prisonguard"
+		{
+			"key_convert additionalequipment" "weapon_shotgun weapon_357"
+			"key_convert additionalequipment" "weapon_ar2 weapon_pistol"
+		}
+		
+		// Generator fight Soldiers
+		"mapname = c17_07 && key_get name = front_soldier"
+		{
+			"rnd_chance 20"
+			{
+				"key_convert additionalequipment" "weapon_ar2 weapon_shotgun"
+			}
+			"else && rnd_chance 50"
+			{
+				"key_convert additionalequipment" "weapon_ar2 weapon_smg1"
+			}
+			"else"
+			{
+				"key_convert additionalequipment" "weapon_smg1 weapon_ar2"
+			}
+		}
+	}
+}

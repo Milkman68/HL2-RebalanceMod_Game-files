@@ -1,0 +1,13 @@
+entedit_manifest
+{
+	"entedit.txt"				"1"
+	"entedit_enemypromotion.txt"		"2"
+	"entedit_rndweapon.txt"			"3"
+	"entedit_custom_1.txt"			"4"
+	"entedit_custom_2.txt"			"5"
+	"entedit_custom_3.txt"			"6"
+	"entedit_custom_4.txt"			"7"
+	"entedit_custom_5.txt"			"8"
+	"entedit_custom_6.txt"			"9"
+	"entedit_custom_7.txt"			"10"
+}

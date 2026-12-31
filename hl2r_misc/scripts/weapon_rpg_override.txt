@@ -1,5 +1,11 @@
 WeaponData
 {
+	npc
+	{
+		"firerate"						"1.0"
+		"spreadcone"					"1.0 1.0 1.0"
+		"sound_per_attack"				"false"
+	}
 	AnimSpeed
 	{
 		"ACT_VM_DRAW"		"1.4"

@@ -46,20 +46,35 @@ entedit
 			"key_convert additionalequipment" "weapon_ar2 weapon_pistol"
 		}
 		
-		// Generator fight Soldiers
-		"mapname = c17_07 && key_get name = front_soldier"
+		"mapname = c17"
 		{
-			"rnd_chance 20"
+			// Generator fight Soldiers
+			"mapname = 07 && key_get name = front_soldier"
 			{
-				"key_convert additionalequipment" "weapon_ar2 weapon_shotgun"
+				"rnd_chance 20"
+				{
+					"key_convert additionalequipment" "weapon_ar2 weapon_shotgun"
+				}
+				"else && rnd_chance 50"
+				{
+					"key_convert additionalequipment" "weapon_ar2 weapon_smg1"
+				}
+				"else"
+				{
+					"key_convert additionalequipment" "weapon_smg1 weapon_ar2"
+				}
 			}
-			"else && rnd_chance 50"
+			"mapname = 6b"
 			{
-				"key_convert additionalequipment" "weapon_ar2 weapon_smg1"
+				"key_convert additionalequipment" "weapon_shotgun weapon_rpg"
+				"rnd_chance 20"
+				{
+					"key_convert additionalequipment" "weapon_ar2 weapon_rpg"
+				}
 			}
-			"else"
+			"mapname > 6 && key_get model != super_soldier && rnd_chance 20"
 			{
-				"key_convert additionalequipment" "weapon_smg1 weapon_ar2"
+				"key_set additionalequipment" "weapon_rpg"
 			}
 		}
 	}

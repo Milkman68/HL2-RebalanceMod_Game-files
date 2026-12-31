@@ -66,14 +66,20 @@ entedit
 			}
 			"mapname = 6b"
 			{
-				"key_convert additionalequipment" "weapon_shotgun weapon_rpg"
-				"rnd_chance 20"
+				"key_get additionalequipment == weapon_shotgun"
 				{
-					"key_convert additionalequipment" "weapon_ar2 weapon_rpg"
+					"key_set model"	"models/combine_heavy_soldier.mdl"
+					"key_set additionalequipment" "weapon_rpg"
+				}
+				"rnd_chance 20 && key_get additionalequipment == weapon_ar2"
+				{
+					"key_set model"	"models/combine_heavy_soldier.mdl"
+					"key_set additionalequipment" "weapon_rpg"
 				}
 			}
 			"mapname > 6 && key_get model != super_soldier && rnd_chance 20"
 			{
+				"key_set model"	"models/combine_heavy_soldier.mdl"
 				"key_set additionalequipment" "weapon_rpg"
 			}
 		}

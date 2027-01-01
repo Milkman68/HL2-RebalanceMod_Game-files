@@ -1,3 +1,30 @@
-entedit
+entedit_rndenemyweapons
 {
+	"key_get classname == npc_combine_s"
+	{
+		"rnd_selector 6"
+		{
+			"key_set additionalequipment" "weapon_smg1"
+		}
+		""
+		{
+			"key_set additionalequipment" "weapon_ar2"
+		}
+		""
+		{
+			"key_set additionalequipment" "weapon_pistol"
+		}
+		""
+		{
+			"key_set additionalequipment" "weapon_357"
+		}
+		""
+		{
+			"key_set additionalequipment" "weapon_shotgun"
+		}
+		""
+		{
+			"key_set additionalequipment" "weapon_rpg"
+		}
+	}
 }

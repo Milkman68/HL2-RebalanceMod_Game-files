@@ -18,7 +18,7 @@ WeaponData
 
 		"firerate_scale"		"1.0			1.0				1.0"		// How much to scale the weapon's firerate
 		"shot_count"			"1	 1			1	1			1	1"		// Min-max amount of shots in a burst
-		"burst_time"			"0.3 0.6		0.3 0.6			0.3 0.6"	// Min-max time between bursts
+		"burst_time"			"4.0 4.0		4.0 4.0			4.0 4.0"	// Min-max time between bursts
 		"spread_scale"			"1.0 1.0		1.0 1.0			1.0 1.0"	// How much to scale the weapon's spread.
 	}
 	TextureData

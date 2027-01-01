@@ -1,3 +1,10 @@
-entedit
+entedit_enemy_promotion
 {
+	"convar hl2r_enemy_promotion == 1"
+	{
+		"key_get classname == npc_combine_s"
+		{
+			"key_set model"  "models/combine_super_soldier.mdl"
+		}
+	}
 }
